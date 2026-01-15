@@ -1,0 +1,70 @@
+/* Custom design below! */
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* BANNER */
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  color: white;
+  font-size: 24px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.btn-primary {
+  background-color: #1EDD88;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background-color: #17c671;
+}
+
+/* HOW IT WORKS */
+.text-center {
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+}
+
+.card {
+  width: 250px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+
+.card img {
+  height: 100px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  ma
